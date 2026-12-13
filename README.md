@@ -6,8 +6,8 @@
 ## Hi there, my name is [Egor](https://github.com/briliov) ✦
 **STATUS:** \
 \- Python Developer Course (Extended) at [Yandex Practicum](https://practicum.yandex.ru) \
-\- Learning Algorithms at [Yandex Education](https://yandex.ru) \
-\- Practicing on [CodeRun](https://yandex.ru) \
+\- Learning Algorithms at [Yandex Education](https://lms.yandex.ru) \
+\- Practicing on [CodeRun](https://coderun.yandex.ru/profile/briliov)) \
 **FOCUS:** Backend Architecture & Creative Logic
 
 ---
