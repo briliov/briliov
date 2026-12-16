@@ -10,9 +10,8 @@
 \- Learning Algorithms at [Yandex Education](https://lms.yandex.ru) \
 \- Practicing on [CodeRun](https://coderun.yandex.ru/profile/briliov) 
 
----
-
 ### ✦ TECH STACK
+---
 
 <p align="left">
 
