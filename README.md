@@ -8,8 +8,7 @@
 **STATUS:** \
 \- Python Developer Course (Extended) at [Yandex Practicum](https://practicum.yandex.ru) \
 \- Learning Algorithms at [Yandex Education](https://lms.yandex.ru) \
-\- Practicing on [CodeRun](https://coderun.yandex.ru/profile/briliov) \
-
+\- Practicing on [CodeRun](https://coderun.yandex.ru/profile/briliov) 
 
 ---
 
