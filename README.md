@@ -4,7 +4,7 @@
 
 
 ## Hi there, my name is [Egor](https://github.com/briliov) ✦
-**FOCUS:** Backend Architecture & Creative Logic
+**FOCUS:** Backend Architecture & Creative Logic \
 **STATUS:** \
 \- Python Developer Course (Extended) at [Yandex Practicum](https://practicum.yandex.ru) \
 \- Learning Algorithms at [Yandex Education](https://lms.yandex.ru) \
