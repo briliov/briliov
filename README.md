@@ -1,14 +1,14 @@
 <!-- markdownlint-configure-file { "MD033": { "allowed_elements": ["p", "img", "br", "a", "details", "summary", "b", "strong", "ul", "li"] } } -->
 
-<p align="left">
+<p align="center">
   
-
 <img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/refs/heads/master/assets/banner/banner.svg" alt="BRILIOV" />
+
 <h3>
-  Hi there, my name is <a href="https://github.com/briliov">Egor</a> ✦
+  <!-- Hi there, my name is <a href="https://github.com/briliov">Egor</a> ✦ -->
 </h3>
 
-<details open>
+<!-- <details open>
   <summary><b>ABOUT ME </b></summary>
   <b>FOCUS:</b> Backend Architecture & Creative Logic<br>
   <b>STATUS:</b>
@@ -17,42 +17,53 @@
     <li>Learning Algorithms at <a href="https://lms.yandex.ru">Yandex Education</a></li>
     <li>Practicing on <a href="https://coderun.yandex.ru/profile/briliov">CodeRun</a></li>
   </ul>
+</details> -->
+
+<details open>
+  <summary><b> ABOUT ME</b></summary>
+  <br>
+  I am a Python Software Engineer focused on building reliable backend systems, data pipelines, and automated workflows.
+  Right now, I am deepening my expertise in backend architecture, data engineering, and algorithms — bridging low-level technical mechanics with pragmatic, product-driven development.<br>
+  <br>
+  • <b>Open to:</b> Backend Engineering roles, internships &amp; open-source collaborations.<br>
+  • <b>Backend Track:</b> Python Developer Course (Extended) at <a href="https://yandex.ru">Yandex Practicum</a>.<br>
+  • <b>Algorithms &amp; Practice:</b> Studying data structures at <a href="https://yandex.ru">Yandex Education</a> &amp; solving problems on <a href="https://yandex.ru">CodeRun</a>.<br>
+  <br>
 </details>
 
 <details>
   <summary><b>TECH STACK</b></summary>
   <br>
-
-<p align="left">
-  <!-- TECH_STACK:START -->
-  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="assets/badges/django.svg" alt="DJANGO" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=djangorest"><img src="assets/badges/djangorest.svg" alt="DRF" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=flask"><img src="assets/badges/flask.svg" alt="FLASK" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=aiohttp"><img src="assets/badges/aiohttp.svg" alt="AIOHTTP" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="assets/badges/pydantic.svg" alt="PYDANTIC" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="assets/badges/pytest.svg" alt="PYTEST" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" vspace="4" hspace="3"></a>
-  <br>
+  <div align="left">
+    <!-- TECH_STACK:START -->
+    <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="assets/badges/django.svg" alt="DJANGO" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=djangorest"><img src="assets/badges/djangorest.svg" alt="DRF" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=flask"><img src="assets/badges/flask.svg" alt="FLASK" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=aiohttp"><img src="assets/badges/aiohttp.svg" alt="AIOHTTP" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="assets/badges/pydantic.svg" alt="PYDANTIC" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="assets/badges/pytest.svg" alt="PYTEST" vspace="4" hspace="3"></a>
+    <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" vspace="4" hspace="3"></a>
+    <br>
     <a href="https://github.com/briliov?tab=repositories&topic=nodejs"><img src="assets/badges/nodejs.svg" alt="NODEJS" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=html5"><img src="assets/badges/html5.svg" alt="HTML5" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="assets/badges/css.svg" alt="CSS" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="assets/badges/bootstrap.svg" alt="BOOTSTRAP" vspace="4" hspace="3"></a>
-  <br>
+    <br>
     <a href="https://github.com/briliov?tab=repositories&topic=postgresql"><img src="assets/badges/postgresql.svg" alt="POSTGRESQL" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=sql"><img src="assets/badges/sql.svg" alt="SQL" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="assets/badges/sqlite.svg" alt="SQLITE" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=sqlalchemy"><img src="assets/badges/sqlalchemy.svg" alt="SQLALCHEMY" vspace="4" hspace="3"></a>
-  <br>
+    <br>
     <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="assets/badges/jwt.svg" alt="JWT" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=swagger"><img src="assets/badges/swagger.svg" alt="SWAGGER" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=openapi"><img src="assets/badges/openapi.svg" alt="OPENAPI" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=postman"><img src="assets/badges/postman.svg" alt="POSTMAN" vspace="4" hspace="3"></a>
-  <br>
+    <br>
     <a href="https://github.com/briliov?tab=repositories&topic=nginx"><img src="assets/badges/nginx.svg" alt="NGINX" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=docker"><img src="assets/badges/docker.svg" alt="DOCKER" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="assets/badges/github-actions.svg" alt="GITHUB ACTIONS" vspace="4" hspace="3"></a>
-  <br>
+    <br>
     <a href="https://github.com/briliov?tab=repositories&topic=ruff"><img src="assets/badges/ruff.svg" alt="RUFF" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="assets/badges/markdown.svg" alt="MARKDOWN" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=powershell"><img src="assets/badges/powershell.svg" alt="POWERSHELL" vspace="4" hspace="3"></a>
@@ -60,12 +71,29 @@
     <a href="https://github.com/briliov?tab=repositories&topic=telegram"><img src="assets/badges/telegram.svg" alt="TELEGRAM" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="assets/badges/vk.svg" alt="VK" vspace="4" hspace="3"></a>
     <a href="https://github.com/briliov?tab=repositories&topic=react"><img src="assets/badges/react.svg" alt="REACT" vspace="4" hspace="3"></a>
-  <!-- TECH_STACK:END -->
-
-  </p>
+    <!-- TECH_STACK:END -->
+  </div>
+  <br>
 </details>
 
-</p>
+<details>
+  <summary><b>KNOWLEDGE BASE &amp; PRACTICE</b></summary>
+  <br>
+  • <b><a href="https://github.com">Data Processing &amp; Excel Reporting</a></b> — Deep dive into Pandas 3.1+, XlsxWriter, and OpenPyXL pipelines with strict type annotations.<br>
+  • <b><a href="https://github.com">Foodgram Backend</a></b> — Full-cycle web service with REST API, PostgreSQL, Docker, Nginx, and CI/CD via GitHub Actions.<br>
+  • <b><a href="https://github.com">YaMDb REST API</a></b> — Review and rating platform with custom role-based permissions and JWT authentication.<br>
+  • <b>Algorithms &amp; Problem Solving</b> — Practicing data structures and algorithmic patterns on <a href="https://yandex.ru">Yandex Education</a> &amp; <a href="https://yandex.ru">CodeRun</a>.<br>
+  <br>
+</details>
+
+<details>
+  <summary><b>PERSONAL PROJECTS &amp; INTERESTS</b></summary>
+  <br>
+  • <b>Environment &amp; Workflow Automation</b> — Maintaining custom <code>.dotfiles</code>, shell wrappers, and automated setup scripts for reproducible macOS/Linux environments.<br>
+  • <b>Systems Under the Hood</b> — Exploring how frameworks, linters, and runtime internals work beneath high-level abstractions.<br>
+  • <b>Engineering Interests</b> — Backend architecture, data engineering pipelines, CLI tooling, and autonomous systems.<br>
+  <br>
+</details>
 
 <!-- 
 ### ✦ PROGRESS & SKILLS
@@ -80,3 +108,4 @@
 
 [![roadmap.sh](https://roadmap.sh/card/wide/669e52f49a21cb3c68b6cb08?variant=dark&roadmaps=)](https://roadmap.sh)
 ![CodeWars Stats](https://www.codewars.com/users/briliov/badges/large) -->
+<p>
