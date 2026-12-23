@@ -103,7 +103,6 @@
 </table>
 <!-- TECH_STACK:END -->
   </div>
-  <br>
 </details>
 
 <details>
