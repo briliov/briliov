@@ -1,4 +1,4 @@
-[Profile](../../../README.md) / [Projects](../../README.md) / [Practice & Educational Projects](../README.md) / **FastAPI & Async**
+[Profile](../../../README.md) / [Projects](../../README.md) / [Yandex Practicum](../README.md) / **FastAPI & Async**
 
 # FastAPI & Async
 
