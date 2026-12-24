@@ -2,13 +2,17 @@
 
 # Practice & Educational Projects
 
+## About
+
 Structured backend, API, and data engineering practice repositories
+
+## Projects
 
 <br>
 <table>
   <thead>
     <tr>
-      <th align="left">Category</th>
+      <th align="left" width="240">Category</th>
       <th align="left">Description</th>
       <th align="left">Key Stack</th>
     </tr>
