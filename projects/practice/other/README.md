@@ -2,7 +2,11 @@
 
 # Core Python & Algorithms
 
+## About
+
 Foundational Python scripts, bots, and interactive apps
+
+## Projects
 
 <br>
 <table>
