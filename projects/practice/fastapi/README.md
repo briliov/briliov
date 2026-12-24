@@ -4,6 +4,7 @@
 
 High-performance asynchronous services and Pydantic pipelines
 
+<br>
 <table>
   <thead>
     <tr>
@@ -14,7 +15,7 @@ High-performance asynchronous services and Pydantic pipelines
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-flask-async-yacut"><b>practicum-flask-async-yacut</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-flask-async-yacut">practicum-flask-async-yacut</a></td>
       <td>YaCut is a URL shortening service. Additional feature: uploading files to Yandex.Disk with the generation of short links for downloading them.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=aiohttp"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/aiohttp.svg" alt="AIOHTTP" height="22" vspace="2" hspace="2"></a>
