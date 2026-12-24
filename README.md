@@ -136,7 +136,7 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
-      <td>Automated GitHub profile builder. Collects repository metadata, descriptions, and README sections across your projects, generates dynamic ASCII/SVG banners, and injects them into your main profile README.md via HTML anchors.</td>
+      <td>Automated GitHub profile &amp; repository README builder: generates custom SVG tech badges, ASCII/SVG banners, and hierarchical project showcases via YAML configs and HTML anchors.</td>
       <td>
       —
       </td>
