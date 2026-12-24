@@ -1,4 +1,4 @@
-[Profile](../../../README.md) / [Projects](../../README.md) / [Practice & Educational Projects](../README.md) / **Core Python & Bots**
+[Profile](../../../README.md) / [Projects](../../README.md) / [Yandex Practicum](../README.md) / **Core Python & Bots**
 
 # Core Python & Bots
 
