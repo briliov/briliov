@@ -124,6 +124,61 @@
   <br>
 
   <!-- PROJECTS:START tag="showcase" -->
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Description</th>
+      <th align="left">Stack</th>
+      <th align="center">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
+      <td>Automated GitHub profile builder. Collects repository metadata, descriptions, and README sections across your projects, generates dynamic ASCII/SVG banners, and injects them into your main profile README.md via HTML anchors.</td>
+      <td>
+      —
+      </td>
+      <td align="center">🟢 Active</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/discord-private-channels">discord-private-channels</a></td>
+      <td>Discord bot which what you can create simple private voice channels!</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      </td>
+      <td align="center">🟢 Active</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/discord-embed-generator">discord-embed-generator</a></td>
+      <td>Discord bot which what you can create simple embed links in chats!</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      </td>
+      <td align="center">🟢 Active</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/vk-rich-preference">vk-rich-preference</a></td>
+      <td>Application gives chance to show music from your status VK.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" height="22" vspace="2" hspace="2"></a>
+      </td>
+      <td align="center">🟢 Active</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/egorbriliov.github.io">egorbriliov.github.io</a></td>
+      <td>My own site</td>
+      <td>
+      —
+      </td>
+      <td align="center">🟢 Active</td>
+    </tr>
+  </tbody>
+</table>
 <!-- PROJECTS:END -->
 
 </details>
