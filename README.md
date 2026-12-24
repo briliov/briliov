@@ -139,7 +139,7 @@
 <table>
   <thead>
     <tr>
-      <th align="left">Category</th>
+      <th align="left" width="240">Category</th>
       <th align="left">Description</th>
       <th align="left">Key Stack</th>
     </tr>
