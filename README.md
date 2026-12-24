@@ -140,7 +140,7 @@
       <td>
       —
       </td>
-      <td align="center">🟢 Active</td>
+      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/discord-private-channels">discord-private-channels</a></td>
@@ -149,7 +149,7 @@
       <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">🟢 Active</td>
+      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/discord-embed-generator">discord-embed-generator</a></td>
@@ -158,7 +158,7 @@
       <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">🟢 Active</td>
+      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/vk-rich-preference">vk-rich-preference</a></td>
@@ -167,7 +167,7 @@
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">🟢 Active</td>
+      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/egorbriliov.github.io">egorbriliov.github.io</a></td>
@@ -175,7 +175,7 @@
       <td>
       —
       </td>
-      <td align="center">🟢 Active</td>
+      <td align="center">—</td>
     </tr>
   </tbody>
 </table>
