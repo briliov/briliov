@@ -8,7 +8,6 @@ Full-stack web platforms and RESTful APIs built with Django
 
 ## Projects
 
-<br>
 <table>
   <thead>
     <tr>
