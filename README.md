@@ -120,62 +120,23 @@
 </details>
 
 <details>
-  <summary><b>KNOWLEDGE BASE &amp; PRACTICE</b></summary>
+  <summary><b>PERSONAL PROJECTS</b></summary>
   <br>
-  • <b><a href="https://github.com">Data Processing &amp; Excel Reporting</a></b> — Deep dive into Pandas 3.1+, XlsxWriter, and OpenPyXL pipelines with strict type annotations.<br>
-  • <b><a href="https://github.com">Foodgram Backend</a></b> — Full-cycle web service with REST API, PostgreSQL, Docker, Nginx, and CI/CD via GitHub Actions.<br>
-  • <b><a href="https://github.com">YaMDb REST API</a></b> — Review and rating platform with custom role-based permissions and JWT authentication.<br>
-  • <b>Algorithms &amp; Problem Solving</b> — Practicing data structures and algorithmic patterns on <a href="https://yandex.ru">Yandex Education</a> &amp; <a href="https://yandex.ru">CodeRun</a>.<br>
-  <br>
+
+  <!-- PROJECTS:START tag="showcase" -->
+  <!-- PROJECTS:END -->
+
 </details>
 
 <details>
+  <summary><b>PRACTICE & EDUCATIONAL PROJECTS</b></summary>
+  <br>
 
-<!-- PROJECTS:START tag="personal" -->
-<!-- PROJECTS:END -->
+  <!-- PROJECTS:START tag="practicum" -->
+  <!-- PROJECTS:END -->
 
-<!-- PROJECTS:START tag="practice" -->
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="240">Category</th>
-      <th align="left">Description</th>
-      <th align="left">Key Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="projects/practice/django/README.md">Django &amp; DRF</a> <sub>[5]</sub></td>
-      <td>Full-stack web platforms and RESTful APIs built with Django</td>
-      <td>
-      —
-      </td>
-    </tr>
-    <tr>
-      <td><a href="projects/practice/fastapi/README.md">FastAPI &amp; Async</a> <sub>[1]</sub></td>
-      <td>High-performance asynchronous services and Pydantic pipelines</td>
-      <td>
-      —
-      </td>
-    </tr>
-    <tr>
-      <td><a href="projects/practice/parsers/README.md">Scraping &amp; ETL Pipelines</a> <sub>[3]</sub></td>
-      <td>Automated HTML/XML parsers, HTTP clients, and Excel reporting</td>
-      <td>
-      —
-      </td>
-    </tr>
-    <tr>
-      <td><a href="projects/practice/other/README.md">Core Python &amp; Algorithms</a> <sub>[4]</sub></td>
-      <td>Foundational Python scripts, bots, and interactive apps</td>
-      <td>
-      —
-      </td>
-    </tr>
-  </tbody>
-</table>
-<!-- PROJECTS:END -->
 </details>
+
 
 <!-- 
 ### ✦ PROGRESS & SKILLS
