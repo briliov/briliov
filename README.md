@@ -130,10 +130,14 @@
 </details>
 
 <details>
+### Personal Projects
+
 <!-- PROJECTS:START tag="personal" -->
 <!-- PROJECTS:END -->
 
-<!-- PROJECTS:START tag="community" -->
+### Practice & Educational Projects
+
+<!-- PROJECTS:START tag="practice" -->
 <!-- PROJECTS:END -->
 </details>
 
