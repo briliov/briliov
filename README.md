@@ -145,22 +145,22 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/gh-readme-hub/blob/master/projects/practice/django/README.md"><b>Django &amp; DRF</b></a></td>
+      <td><a href="projects/practice/django/README.md"><b>Django &amp; DRF</b></a></td>
       <td>Full-stack web platforms and RESTful APIs built with Django</td>
       <td align="center">5</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/gh-readme-hub/blob/master/projects/practice/fastapi/README.md"><b>FastAPI &amp; Async</b></a></td>
+      <td><a href="projects/practice/fastapi/README.md"><b>FastAPI &amp; Async</b></a></td>
       <td>High-performance asynchronous services and Pydantic pipelines</td>
       <td align="center">1</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/gh-readme-hub/blob/master/projects/practice/parsers/README.md"><b>Scraping &amp; ETL Pipelines</b></a></td>
+      <td><a href="projects/practice/parsers/README.md"><b>Scraping &amp; ETL Pipelines</b></a></td>
       <td>Automated HTML/XML parsers, HTTP clients, and Excel reporting</td>
       <td align="center">3</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/gh-readme-hub/blob/master/projects/practice/other/README.md"><b>Core Python &amp; Algorithms</b></a></td>
+      <td><a href="projects/practice/other/README.md"><b>Core Python &amp; Algorithms</b></a></td>
       <td>Foundational Python scripts, bots, and interactive apps</td>
       <td align="center">4</td>
     </tr>
