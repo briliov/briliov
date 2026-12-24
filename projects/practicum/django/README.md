@@ -1,4 +1,4 @@
-[Profile](../../../README.md) / [Projects](../../README.md) / [Practice & Educational Projects](../README.md) / **Django & DRF**
+[Profile](../../../README.md) / [Projects](../../README.md) / [Yandex Practicum](../README.md) / **Django & DRF**
 
 # Django & DRF
 
