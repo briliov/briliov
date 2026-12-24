@@ -130,12 +130,9 @@
 </details>
 
 <details>
-### Personal Projects
 
 <!-- PROJECTS:START tag="personal" -->
 <!-- PROJECTS:END -->
-
-### Practice & Educational Projects
 
 <!-- PROJECTS:START tag="practice" -->
 <table>
