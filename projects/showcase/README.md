@@ -25,6 +25,8 @@ Independent tools, bots, and full-stack pet projects
       <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=svg"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/svg.svg" alt="SVG" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=yaml"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/yaml.svg" alt="YAML" height="22" vspace="2" hspace="2"></a>
       </td>
       <td align="center">—</td>
     </tr>
