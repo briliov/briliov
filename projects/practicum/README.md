@@ -18,7 +18,7 @@ Extended 14-month backend engineering program focused on designing production we
   </thead>
   <tbody>
     <tr>
-      <td><a href="django/README.md">Django &amp; DRF</a> <sub>[5]</sub></td>
+      <td><a href="django/README.md">Django &amp; DRF</a> <sub>[5 projects]</sub></td>
       <td>Full-stack web platforms and RESTful APIs built with Django</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
@@ -48,7 +48,7 @@ Extended 14-month backend engineering program focused on designing production we
       </td>
     </tr>
     <tr>
-      <td><a href="fastapi/README.md">FastAPI &amp; Async</a> <sub>[2]</sub></td>
+      <td><a href="fastapi/README.md">FastAPI &amp; Async</a> <sub>[2 projects]</sub></td>
       <td>High-performance asynchronous services and Pydantic pipelines</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
@@ -69,7 +69,7 @@ Extended 14-month backend engineering program focused on designing production we
       </td>
     </tr>
     <tr>
-      <td><a href="parsers/README.md">Scraping &amp; ETL Pipelines</a> <sub>[4]</sub></td>
+      <td><a href="parsers/README.md">Scraping &amp; ETL Pipelines</a> <sub>[4 projects]</sub></td>
       <td>Automated HTML/XML parsers, HTTP clients, and Excel reporting</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
@@ -86,7 +86,7 @@ Extended 14-month backend engineering program focused on designing production we
       </td>
     </tr>
     <tr>
-      <td><a href="other/README.md">Core Python &amp; Bots</a> <sub>[3]</sub></td>
+      <td><a href="other/README.md">Core Python &amp; Bots</a> <sub>[3 projects]</sub></td>
       <td>Foundational Python scripts, chatbots, and interactive apps</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
