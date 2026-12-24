@@ -3,11 +3,9 @@
 # Projects Showcase
 
 ## About
-
 Overview of personal pet projects, open-source tools, and backend practice repositories
 
 ## Projects
-
 <table>
   <thead>
     <tr>
