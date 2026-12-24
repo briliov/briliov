@@ -4,6 +4,7 @@
 
 Foundational Python scripts, bots, and interactive apps
 
+<br>
 <table>
   <thead>
     <tr>
@@ -14,7 +15,7 @@ Foundational Python scripts, bots, and interactive apps
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-room-reservation"><b>practicum-room-reservation</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-room-reservation">practicum-room-reservation</a></td>
       <td>Asynchronous FastAPI service for managing meeting room reservations with JWT authentication, SQLAlchemy 2.0, Alembic migrations, and automated Excel report generation via Yandex Disk REST API.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=alembic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/alembic.svg" alt="ALEMBIC" height="22" vspace="2" hspace="2"></a>
@@ -26,7 +27,7 @@ Foundational Python scripts, bots, and interactive apps
       </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-pygame-the-snake"><b>practicum-pygame-the-snake</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-pygame-the-snake">practicum-pygame-the-snake</a></td>
       <td>The player controls a snake that grows in length as it consumes food. The game ends if the snake hits the boundaries of the screen or its own body.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=pygame"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pygame.svg" alt="PYGAME" height="22" vspace="2" hspace="2"></a>
@@ -35,7 +36,7 @@ Foundational Python scripts, bots, and interactive apps
       </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-pandas-xlsx"><b>practicum-pandas-xlsx</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-pandas-xlsx">practicum-pandas-xlsx</a></td>
       <td>Python data analysis and automated Excel report generation practice using Pandas (3.1+), XlsxWriter, and OpenPyXL</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=openpyxl"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/openpyxl.svg" alt="OPENPYXL" height="22" vspace="2" hspace="2"></a>
@@ -45,7 +46,7 @@ Foundational Python scripts, bots, and interactive apps
       </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-telebot-kitty"><b>practicum-telebot-kitty</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-telebot-kitty">practicum-telebot-kitty</a></td>
       <td>A free, privacy-focused Telegram bot built with Python and pyTelegramBotAPI for cat lovers.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
