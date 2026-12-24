@@ -144,7 +144,7 @@
   <tbody>
     <tr>
       <td><a href="projects/practicum/README.md">Yandex Practicum</a> <sub>[14]</sub></td>
-      <td>Extended 14-month Python Developer track: algorithms &amp; data structures, OOP, REST &amp; async APIs (Django, DRF, FastAPI, Flask, Pydantic), databases &amp; migrations (PostgreSQL, SQLAlchemy, Alembic), DevOps &amp; CI/CD (Docker, Nginx, GitHub Actions), ETL scraping &amp; Excel automation (BeautifulSoup, lxml, pandas, openpyxl), Telegram bots, and automated testing (pytest).</td>
+      <td>Extended 14-month backend engineering program focused on designing production web services, relational database schemas, automated ETL data pipelines, and containerized CI/CD deployments from scratch.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" height="22" vspace="2" hspace="2"></a>
