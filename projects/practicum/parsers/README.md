@@ -1,4 +1,4 @@
-[Profile](../../../README.md) / [Projects](../../README.md) / [Practice & Educational Projects](../README.md) / **Scraping & ETL Pipelines**
+[Profile](../../../README.md) / [Projects](../../README.md) / [Yandex Practicum](../README.md) / **Scraping & ETL Pipelines**
 
 # Scraping & ETL Pipelines
 
