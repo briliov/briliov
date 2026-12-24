@@ -4,7 +4,7 @@
 
 ## About
 
-Extended 14-month Python Developer track covering algorithms, OOP, Django, DRF, FastAPI, SQLAlchemy, Docker, and CI/CD
+Extended 14-month Python Developer track: algorithms & data structures, OOP, REST & async APIs (Django, DRF, FastAPI, Flask, Pydantic), databases & migrations (PostgreSQL, SQLAlchemy, Alembic), DevOps & CI/CD (Docker, Nginx, GitHub Actions), ETL scraping & Excel automation (BeautifulSoup, lxml, pandas, openpyxl), Telegram bots, and automated testing (pytest).
 
 ## Projects
 
