@@ -17,8 +17,8 @@ Overview of personal pet projects, open-source tools, and backend practice repos
   </thead>
   <tbody>
     <tr>
-      <td><a href="practicum/README.md">Practice &amp; Educational Projects</a> <sub>[14]</sub></td>
-      <td>Structured backend, API, and data engineering practice repositories</td>
+      <td><a href="practicum/README.md">Yandex Practicum</a> <sub>[14]</sub></td>
+      <td>Extended 14-month Python Developer track covering algorithms, OOP, Django, DRF, FastAPI, SQLAlchemy, Docker, and CI/CD</td>
     </tr>
   </tbody>
 </table>
