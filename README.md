@@ -47,6 +47,8 @@
       <a href="https://github.com/briliov?tab=repositories&topic=aiohttp"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/aiohttp.svg" alt="AIOHTTP" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pydantic.svg" alt="PYDANTIC" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pygame"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pygame.svg" alt="PYGAME" vspace="4" hspace="3"></a>
     </td>
   </tr>
   <tr>
@@ -56,8 +58,11 @@
       <a href="https://github.com/briliov?tab=repositories&topic=swagger"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/swagger.svg" alt="SWAGGER" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=telegram"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/telegram.svg" alt="TELEGRAM" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jwt.svg" alt="JWT" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=oauth2"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/oauth2.svg" alt="OAUTH2" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=httpx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/httpx.svg" alt="HTTPX" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=requests"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/requests.svg" alt="REQUESTS" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=postman"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postman.svg" alt="POSTMAN" vspace="4" hspace="3"></a>
     </td>
   </tr>
@@ -66,6 +71,7 @@
     <td>
       <a href="https://github.com/briliov?tab=repositories&topic=postgresql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postgresql.svg" alt="POSTGRESQL" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=sqlalchemy"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlalchemy.svg" alt="SQLALCHEMY" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=alembic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/alembic.svg" alt="ALEMBIC" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlite.svg" alt="SQLITE" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=sql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sql.svg" alt="SQL" vspace="4" hspace="3"></a>
     </td>
@@ -74,6 +80,10 @@
     <td width="220"><b>Data & Scripting</b></td>
     <td>
       <a href="https://github.com/briliov?tab=repositories&topic=pandas"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pandas.svg" alt="PANDAS" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=beautifulsoup"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/beautifulsoup.svg" alt="BEAUTIFULSOUP" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=lxml"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/lxml.svg" alt="LXML" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=openpyxl"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/openpyxl.svg" alt="OPENPYXL" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=powershell"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/powershell.svg" alt="POWERSHELL" vspace="4" hspace="3"></a>
     </td>
   </tr>
