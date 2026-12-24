@@ -4,6 +4,7 @@
 
 Automated HTML/XML parsers, HTTP clients, and Excel reporting
 
+<br>
 <table>
   <thead>
     <tr>
@@ -14,7 +15,7 @@ Automated HTML/XML parsers, HTTP clients, and Excel reporting
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-yandex-disk-api-uploader"><b>practicum-yandex-disk-api-uploader</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-yandex-disk-api-uploader">practicum-yandex-disk-api-uploader</a></td>
       <td>Automated ETL pipeline for generating styled Excel reports in memory with pandas and xlsxwriter and uploading them to Yandex Disk via REST API using httpx.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=httpx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/httpx.svg" alt="HTTPX" height="22" vspace="2" hspace="2"></a>
@@ -25,7 +26,7 @@ Automated HTML/XML parsers, HTTP clients, and Excel reporting
       </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-training-parsing"><b>practicum-training-parsing</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-training-parsing">practicum-training-parsing</a></td>
       <td>Practicum Training Parsing is a collection of Python scripts for web scraping, HTTP request caching, regular expressions, and command-line argument parsing.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=beautifulsoup"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/beautifulsoup.svg" alt="BEAUTIFULSOUP" height="22" vspace="2" hspace="2"></a>
@@ -37,7 +38,7 @@ Automated HTML/XML parsers, HTTP clients, and Excel reporting
       </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-parser-yap"><b>practicum-parser-yap</b></a></td>
+      <td><a href="https://github.com/briliov/practicum-parser-yap">practicum-parser-yap</a></td>
       <td>Practicum Parser YAP is a command-line Python web scraper for parsing docs.python.org, featuring HTTP response caching, rotating file logging, and multiple output formats.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=beautifulsoup"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/beautifulsoup.svg" alt="BEAUTIFULSOUP" height="22" vspace="2" hspace="2"></a>
