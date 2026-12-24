@@ -2,7 +2,11 @@
 
 # FastAPI & Async
 
+## About
+
 High-performance asynchronous services and Pydantic pipelines
+
+## Projects
 
 <br>
 <table>
