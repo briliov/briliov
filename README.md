@@ -124,7 +124,7 @@
   <br>
 
   <!-- PROJECTS:START tag="showcase" -->
-  <!-- PROJECTS:END -->
+<!-- PROJECTS:END -->
 
 </details>
 
@@ -133,7 +133,33 @@
   <br>
 
   <!-- PROJECTS:START tag="practicum" -->
-  <!-- PROJECTS:END -->
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="240">Category</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="projects/practicum/django/README.md">Django &amp; DRF</a> <sub>[5]</sub></td>
+      <td>Full-stack web platforms and RESTful APIs built with Django</td>
+    </tr>
+    <tr>
+      <td><a href="projects/practicum/fastapi/README.md">FastAPI &amp; Async</a> <sub>[2]</sub></td>
+      <td>High-performance asynchronous services and Pydantic pipelines</td>
+    </tr>
+    <tr>
+      <td><a href="projects/practicum/parsers/README.md">Scraping &amp; ETL Pipelines</a> <sub>[4]</sub></td>
+      <td>Automated HTML/XML parsers, HTTP clients, and Excel reporting</td>
+    </tr>
+    <tr>
+      <td><a href="projects/practicum/other/README.md">Core Python &amp; Bots</a> <sub>[3]</sub></td>
+      <td>Foundational Python scripts, chatbots, and interactive apps</td>
+    </tr>
+  </tbody>
+</table>
+<!-- PROJECTS:END -->
 
 </details>
 
