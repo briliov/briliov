@@ -1,10 +1,10 @@
-[Profile](../../README.md) / [Projects](../README.md) / **Practice & Educational Projects**
+[Profile](../../README.md) / [Projects](../README.md) / **Yandex Practicum**
 
-# Practice & Educational Projects
+# Yandex Practicum
 
 ## About
 
-Structured backend, API, and data engineering practice repositories
+Extended 14-month Python Developer track covering algorithms, OOP, Django, DRF, FastAPI, SQLAlchemy, Docker, and CI/CD
 
 ## Projects
 
