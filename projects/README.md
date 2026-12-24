@@ -18,6 +18,13 @@ Overview of personal pet projects, open-source tools, and backend practice repos
   </thead>
   <tbody>
     <tr>
+      <td><a href="showcase/README.md">Personal Projects</a> <sub>[5]</sub></td>
+      <td>Independent tools, bots, and full-stack pet projects</td>
+      <td>
+      —
+      </td>
+    </tr>
+    <tr>
       <td><a href="practicum/README.md">Yandex Practicum</a> <sub>[14]</sub></td>
       <td>Extended 14-month backend engineering program focused on designing production web services, relational database schemas, automated ETL data pipelines, and containerized CI/CD deployments from scratch.</td>
       <td>
