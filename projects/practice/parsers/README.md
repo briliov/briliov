@@ -8,7 +8,6 @@ Automated HTML/XML parsers, HTTP clients, and Excel reporting
 
 ## Projects
 
-<br>
 <table>
   <thead>
     <tr>
