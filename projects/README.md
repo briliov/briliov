@@ -8,7 +8,6 @@ Overview of personal pet projects, open-source tools, and backend practice repos
 
 ## Projects
 
-<br>
 <table>
   <thead>
     <tr>
@@ -22,9 +21,7 @@ Overview of personal pet projects, open-source tools, and backend practice repos
       <td><a href="practice/README.md">Practice &amp; Educational Projects</a> <sub>[13]</sub></td>
       <td>Structured backend, API, and data engineering practice repositories</td>
       <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" height="22" vspace="2" hspace="2"></a>
+      —
       </td>
     </tr>
   </tbody>
