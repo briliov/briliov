@@ -14,7 +14,6 @@ Independent tools, bots, and full-stack pet projects
       <th align="left">Project</th>
       <th align="left">Description</th>
       <th align="left">Stack</th>
-      <th align="center">Status</th>
     </tr>
   </thead>
   <tbody>
@@ -29,7 +28,6 @@ Independent tools, bots, and full-stack pet projects
       <a href="https://github.com/briliov?tab=repositories&topic=svg"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/svg.svg" alt="SVG" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=yaml"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/yaml.svg" alt="YAML" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/discord-private-channels">discord-private-channels</a></td>
@@ -38,7 +36,6 @@ Independent tools, bots, and full-stack pet projects
       <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/discord-embed-generator">discord-embed-generator</a></td>
@@ -47,7 +44,6 @@ Independent tools, bots, and full-stack pet projects
       <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/vk-rich-preference">vk-rich-preference</a></td>
@@ -56,7 +52,6 @@ Independent tools, bots, and full-stack pet projects
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">—</td>
     </tr>
     <tr>
       <td><a href="https://github.com/briliov/egorbriliov.github.io">egorbriliov.github.io</a></td>
@@ -66,7 +61,6 @@ Independent tools, bots, and full-stack pet projects
       <a href="https://github.com/briliov?tab=repositories&topic=javascript"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/javascript.svg" alt="JAVASCRIPT" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=json"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/json.svg" alt="JSON" height="22" vspace="2" hspace="2"></a>
       </td>
-      <td align="center">—</td>
     </tr>
   </tbody>
 </table>
