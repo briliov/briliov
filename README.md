@@ -130,12 +130,11 @@
 </details>
 
 <details>
-  <summary><b>PERSONAL PROJECTS &amp; INTERESTS</b></summary>
-  <br>
-  • <b>Environment &amp; Workflow Automation</b> — Maintaining custom <code>.dotfiles</code>, shell wrappers, and automated setup scripts for reproducible macOS/Linux environments.<br>
-  • <b>Systems Under the Hood</b> — Exploring how frameworks, linters, and runtime internals work beneath high-level abstractions.<br>
-  • <b>Engineering Interests</b> — Backend architecture, data engineering pipelines, CLI tooling, and autonomous systems.<br>
-  <br>
+<!-- PROJECTS:START tag="personal" -->
+<!-- PROJECTS:END -->
+
+<!-- PROJECTS:START tag="community" -->
+<!-- PROJECTS:END -->
 </details>
 
 <!-- 
