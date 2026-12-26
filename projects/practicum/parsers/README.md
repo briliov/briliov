@@ -52,12 +52,5 @@ Automated HTML/XML parsers, HTTP clients, and Excel reporting
       <a href="https://github.com/briliov?tab=repositories&topic=requests"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/requests.svg" alt="REQUESTS" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/briliov/praciticum-yatube-parsing">praciticum-yatube-parsing</a></td>
-      <td>No description provided.</td>
-      <td>
-      —
-      </td>
-    </tr>
   </tbody>
 </table>

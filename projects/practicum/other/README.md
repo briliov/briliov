@@ -44,5 +44,12 @@ Foundational Python scripts, chatbots, and interactive apps
       <a href="https://github.com/briliov?tab=repositories&topic=telegram"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/telegram.svg" alt="TELEGRAM" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/practicum-yatube-parsing">practicum-yatube-parsing</a></td>
+      <td>No description provided.</td>
+      <td>
+      —
+      </td>
+    </tr>
   </tbody>
 </table>
