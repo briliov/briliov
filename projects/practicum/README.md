@@ -86,7 +86,7 @@ Extended 14-month backend engineering program focused on designing production we
       </td>
     </tr>
     <tr>
-      <td><a href="other/README.md">Core Python &amp; Bots</a> <sub>[4 projects]</sub></td>
+      <td><a href="other/README.md">Core Python &amp; Bots</a> <sub>[8 projects]</sub></td>
       <td>Foundational Python scripts, chatbots, and interactive apps</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>

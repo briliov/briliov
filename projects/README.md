@@ -25,7 +25,7 @@ Overview of personal pet projects, open-source tools, and backend practice repos
       </td>
     </tr>
     <tr>
-      <td><a href="practicum/README.md">Yandex Practicum</a> <sub>[14 projects]</sub></td>
+      <td><a href="practicum/README.md">Yandex Practicum</a> <sub>[18 projects]</sub></td>
       <td>Extended 14-month backend engineering program focused on designing production web services, relational database schemas, automated ETL data pipelines, and containerized CI/CD deployments from scratch.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
