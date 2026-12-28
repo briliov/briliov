@@ -161,9 +161,10 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a><br><sub><a href="showcase, status-active,, ,,,,,, e">Live Demo</a></sub></td>
+      <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
       <td>Automated GitHub profile &amp; repository README builder: generates custom SVG tech badges, ASCII/SVG banners, and hierarchical project showcases via YAML configs and HTML anchors.</td>
       <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=automation"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/automation.svg" alt="AUTOMATION" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
@@ -231,7 +232,7 @@
       <td align="center">—</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/briliov/briliov.github.io">briliov.github.io</a><br><sub><a href="https://briliov.github.io/">Live Demo</a></sub></td>
+      <td><a href="https://github.com/briliov/briliov.github.io">briliov.github.io</a></td>
       <td>Personal developer portfolio and interactive resume showcasing backend projects, technical stack, and contact links.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=html5"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/html5.svg" alt="HTML5" height="22" vspace="2" hspace="2"></a>
