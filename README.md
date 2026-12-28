@@ -136,7 +136,7 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="projects/practicum/README.md">Yandex Practicum</a> <sub>[15 projects]</sub></td>
+      <td><a href="projects/practicum/README.md">Yandex Practicum</a> <sub>[19 projects]</sub></td>
       <td>Extended 14-month backend engineering program focused on designing production web services, relational database schemas, automated ETL data pipelines, and containerized CI/CD deployments from scratch.</td>
     </tr>
   </tbody>
