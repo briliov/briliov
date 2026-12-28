@@ -4,7 +4,7 @@
 
 ## About
 
-Full-stack web platforms and RESTful APIs built with Django
+Full-stack web platforms and RESTful APIs built with Django & DRF
 
 ## Projects
 
