@@ -1,10 +1,10 @@
-[Profile](../../../README.md) / [Projects](../../README.md) / [Yandex Practicum](../README.md) / **Bots & Core Python**
+[Profile](../../../README.md) / [Projects](../../README.md) / [Yandex Practicum](../README.md) / **Data ETL, Bots & Automation**
 
-# Bots & Core Python
+# Data ETL, Bots & Automation
 
 ## About
 
-Automated Telegram notification bots and interactive Python applications
+Automated Excel/Yandex Disk reporting pipelines, Telegram polling bots, and core Python apps
 
 ## Projects
 
@@ -28,10 +28,42 @@ Automated Telegram notification bots and interactive Python applications
       </td>
     </tr>
     <tr>
+      <td><a href="https://github.com/briliov/practicum-yandex-disk-api-uploader">practicum-yandex-disk-api-uploader</a></td>
+      <td>Automated ETL pipeline for generating styled Excel reports in memory with pandas and xlsxwriter and uploading them to Yandex Disk via REST API using httpx.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=httpx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/httpx.svg" alt="HTTPX" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=oauth2"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/oauth2.svg" alt="OAUTH2" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pandas"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pandas.svg" alt="PANDAS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/briliov/practicum-pygame-the-snake">practicum-pygame-the-snake</a></td>
       <td>The player controls a snake that grows in length as it consumes food. The game ends if the snake hits the boundaries of the screen or its own body.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=pygame"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pygame.svg" alt="PYGAME" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/practicum-pandas-xlsx">practicum-pandas-xlsx</a></td>
+      <td>Python data analysis and automated Excel report generation practice using Pandas (3.1+), XlsxWriter, and OpenPyXL</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=openpyxl"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/openpyxl.svg" alt="OPENPYXL" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pandas"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pandas.svg" alt="PANDAS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/practicum-django-testing">practicum-django-testing</a></td>
+      <td>This project was developed as part of the Yandex Practicum curriculum. The main goal was to master Django application testing using various frameworks and methodologies.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" height="22" vspace="2" hspace="2"></a>
       </td>
