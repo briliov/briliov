@@ -18,7 +18,7 @@ Extended 14-month backend engineering program focused on designing production we
   </thead>
   <tbody>
     <tr>
-      <td><a href="django/README.md">Django &amp; DRF</a> <sub>[5 projects]</sub></td>
+      <td><a href="django/README.md">Django &amp; DRF</a> <sub>[6 projects]</sub></td>
       <td>Full-stack web platforms and RESTful APIs built with Django</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
@@ -41,6 +41,7 @@ Extended 14-month backend engineering program focused on designing production we
       <a href="https://github.com/briliov?tab=repositories&topic=docker"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/docker.svg" alt="DOCKER" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=react"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/react.svg" alt="REACT" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=nodejs"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nodejs.svg" alt="NODEJS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=html5"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/html5.svg" alt="HTML5" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/css.svg" alt="CSS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/bootstrap.svg" alt="BOOTSTRAP" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=ruff"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/ruff.svg" alt="RUFF" height="22" vspace="2" hspace="2"></a>
@@ -52,24 +53,32 @@ Extended 14-month backend engineering program focused on designing production we
       <td>High-performance asynchronous services and Pydantic pipelines</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=fastapi"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/fastapi.svg" alt="FASTAPI" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=flask"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flask.svg" alt="FLASK" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=aiohttp"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/aiohttp.svg" alt="AIOHTTP" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pydantic.svg" alt="PYDANTIC" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=openapi"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/openapi.svg" alt="OPENAPI" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=swagger"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/swagger.svg" alt="SWAGGER" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jwt.svg" alt="JWT" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=postman"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postman.svg" alt="POSTMAN" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=postgresql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postgresql.svg" alt="POSTGRESQL" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=sqlalchemy"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlalchemy.svg" alt="SQLALCHEMY" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=alembic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/alembic.svg" alt="ALEMBIC" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlite.svg" alt="SQLITE" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=sql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sql.svg" alt="SQL" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=git"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/git.svg" alt="GIT" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=nginx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nginx.svg" alt="NGINX" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=docker"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/docker.svg" alt="DOCKER" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=html5"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/html5.svg" alt="HTML5" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/css.svg" alt="CSS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/bootstrap.svg" alt="BOOTSTRAP" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
     <tr>
-      <td><a href="parsers/README.md">Scraping &amp; ETL Pipelines</a> <sub>[3 projects]</sub></td>
+      <td><a href="parsers/README.md">Scraping &amp; ETL Pipelines</a> <sub>[1 project]</sub></td>
       <td>Automated HTML/XML parsers, HTTP clients, and Excel reporting</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
@@ -86,7 +95,7 @@ Extended 14-month backend engineering program focused on designing production we
       </td>
     </tr>
     <tr>
-      <td><a href="other/README.md">Core Python &amp; Bots</a> <sub>[9 projects]</sub></td>
+      <td><a href="other/README.md">Core Python &amp; Bots</a> <sub>[10 projects]</sub></td>
       <td>Foundational Python scripts, chatbots, and interactive apps</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
