@@ -36,5 +36,13 @@ Automated Telegram polling bots and core object-oriented Python applications
       <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/practicum-telebot-kitty">practicum-telebot-kitty</a></td>
+      <td>A free, privacy-focused Telegram bot built with Python and pyTelegramBotAPI for cat lovers.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=telegram"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/telegram.svg" alt="TELEGRAM" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
   </tbody>
 </table>

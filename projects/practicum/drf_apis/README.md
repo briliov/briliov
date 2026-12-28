@@ -18,6 +18,17 @@ Documentation-first RESTful services with JWT authentication and OpenAPI/ReDoc s
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/briliov/practicum-django-testing">practicum-django-testing</a></td>
+      <td>This project was developed as part of the Yandex Practicum curriculum. The main goal was to master Django application testing using various frameworks and methodologies.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pythonanywhere"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pythonanywhere.svg" alt="PYTHONANYWHERE" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/briliov/practicum-django-rest-api-yamdb">practicum-django-rest-api-yamdb</a></td>
       <td>REST API service for collecting user reviews on films, books, and music, built with a documentation-first approach using ReDoc.</td>
       <td>
