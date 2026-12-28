@@ -19,6 +19,18 @@ Independent tools, automation bots, and developer utilities
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
+      <td>Automated GitHub profile &amp; repository README builder: generates custom SVG tech badges, ASCII/SVG banners, and hierarchical project showcases via YAML configs and HTML anchors.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=svg"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/svg.svg" alt="SVG" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=yaml"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/yaml.svg" alt="YAML" height="22" vspace="2" hspace="2"></a>
+      </td>
+      <td align="center">—</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/briliov/practicum-qrkot-spreadsheets">practicum-qrkot-spreadsheets</a></td>
       <td>Asynchronous FastAPI service for a cat charity foundation with automated FIFO donation distribution and Excel report generation via Yandex Disk REST API.</td>
       <td>
@@ -28,18 +40,6 @@ Independent tools, automation bots, and developer utilities
       <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pydantic.svg" alt="PYDANTIC" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=sqlalchemy"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlalchemy.svg" alt="SQLALCHEMY" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
-      </td>
-      <td align="center">—</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
-      <td>Automated GitHub profile &amp; repository README builder: generates custom SVG tech badges, ASCII/SVG banners, and hierarchical project showcases via YAML configs and HTML anchors.</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=svg"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/svg.svg" alt="SVG" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=yaml"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/yaml.svg" alt="YAML" height="22" vspace="2" hspace="2"></a>
       </td>
       <td align="center">—</td>
     </tr>
