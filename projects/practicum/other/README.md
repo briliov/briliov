@@ -18,24 +18,6 @@ Foundational Python scripts, chatbots, and interactive apps
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/practicum-kittygram">practicum-kittygram</a></td>
-      <td>Kittygram Final is a hands-on project featuring a pet lovers&#x27; social network. The stack combines a Django REST Framework backend, a React frontend, and an Nginx gateway, all orchestrated via Docker and deployed automatically using a GitHub Actions CI/CD pipeline</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=docker"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/docker.svg" alt="DOCKER" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=git"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/git.svg" alt="GIT" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jwt.svg" alt="JWT" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=nginx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nginx.svg" alt="NGINX" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=postgresql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postgresql.svg" alt="POSTGRESQL" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=powershell"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/powershell.svg" alt="POWERSHELL" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=swagger"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/swagger.svg" alt="SWAGGER" height="22" vspace="2" hspace="2"></a>
-      </td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/briliov/practicum-homework-bot">practicum-homework-bot</a></td>
       <td>Telegram bot for automated tracking of Yandex Practicum homework review statuses via REST API polling with structured logging and exception handling.</td>
       <td>
@@ -43,6 +25,17 @@ Foundational Python scripts, chatbots, and interactive apps
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=requests"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/requests.svg" alt="REQUESTS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=telegram"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/telegram.svg" alt="TELEGRAM" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/practicum-yandex-disk-api-uploader">practicum-yandex-disk-api-uploader</a></td>
+      <td>Automated ETL pipeline for generating styled Excel reports in memory with pandas and xlsxwriter and uploading them to Yandex Disk via REST API using httpx.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=httpx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/httpx.svg" alt="HTTPX" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=oauth2"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/oauth2.svg" alt="OAUTH2" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pandas"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pandas.svg" alt="PANDAS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
     <tr>
@@ -65,23 +58,35 @@ Foundational Python scripts, chatbots, and interactive apps
       </td>
     </tr>
     <tr>
+      <td><a href="https://github.com/briliov/practicum-training-parsing">practicum-training-parsing</a></td>
+      <td>Practicum Training Parsing is a collection of Python scripts for web scraping, HTTP request caching, regular expressions, and command-line argument parsing.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=beautifulsoup"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/beautifulsoup.svg" alt="BEAUTIFULSOUP" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=requests"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/requests.svg" alt="REQUESTS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=sql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sql.svg" alt="SQL" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/briliov/practicum-room-reservation">practicum-room-reservation</a></td>
+      <td>Asynchronous FastAPI service for managing meeting room reservations with JWT authentication, SQLAlchemy 2.0, Alembic migrations, and automated Excel report generation via Yandex Disk REST API.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=alembic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/alembic.svg" alt="ALEMBIC" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pydantic.svg" alt="PYDANTIC" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=sqlalchemy"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlalchemy.svg" alt="SQLALCHEMY" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlite.svg" alt="SQLITE" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/briliov/practicum-telebot-kitty">practicum-telebot-kitty</a></td>
       <td>A free, privacy-focused Telegram bot built with Python and pyTelegramBotAPI for cat lovers.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=telegram"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/telegram.svg" alt="TELEGRAM" height="22" vspace="2" hspace="2"></a>
-      </td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/briliov/practicum-qrkot-spreadsheets">practicum-qrkot-spreadsheets</a></td>
-      <td>Asynchronous FastAPI service for a cat charity foundation with automated FIFO donation distribution and Excel report generation via Yandex Disk REST API.</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=alembic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/alembic.svg" alt="ALEMBIC" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=fastapi"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/fastapi.svg" alt="FASTAPI" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=httpx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/httpx.svg" alt="HTTPX" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=pydantic"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pydantic.svg" alt="PYDANTIC" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=sqlalchemy"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlalchemy.svg" alt="SQLALCHEMY" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=xlsxwriter"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/xlsxwriter.svg" alt="XLSXWRITER" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
     <tr>
