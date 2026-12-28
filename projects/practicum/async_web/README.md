@@ -21,6 +21,7 @@ Asynchronous microservices built with FastAPI, Flask, Aiohttp, SQLAlchemy 2.0, a
       <td><a href="https://github.com/briliov/practicum-flask-async-yacut">practicum-flask-async-yacut</a></td>
       <td>YaCut is a URL shortening service. Additional feature: uploading files to Yandex.Disk with the generation of short links for downloading them.</td>
       <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=aiohttp"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/aiohttp.svg" alt="AIOHTTP" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/bootstrap.svg" alt="BOOTSTRAP" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/css.svg" alt="CSS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=flask"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flask.svg" alt="FLASK" height="22" vspace="2" hspace="2"></a>
