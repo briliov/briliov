@@ -89,7 +89,7 @@ Extended 14-month backend engineering program focused on designing production we
       </td>
     </tr>
     <tr>
-      <td><a href="bots_core/README.md">Bots &amp; Python Fundamentals</a> <sub>[6 projects]</sub></td>
+      <td><a href="bots_core/README.md">Bots &amp; Python Fundamentals</a> <sub>[2 projects]</sub></td>
       <td>Automated Telegram polling bots and core object-oriented Python applications</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
