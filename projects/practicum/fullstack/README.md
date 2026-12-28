@@ -18,6 +18,18 @@ End-to-end web applications combining Django backends, frontend interfaces, and 
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/briliov/practicum-django-blogicum">practicum-django-blogicum</a></td>
+      <td>This repository combines projects developed as part of the Yandex Practicum curriculum. Blogicum is a web platform where users can share their thoughts, create personal pages, and organize publications into thematic categories.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/bootstrap.svg" alt="BOOTSTRAP" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/css.svg" alt="CSS" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlite.svg" alt="SQLITE" height="22" vspace="2" hspace="2"></a>
+      </td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/briliov/practicum-kittygram">practicum-kittygram</a></td>
       <td>Kittygram Final is a hands-on project featuring a pet lovers&#x27; social network. The stack combines a Django REST Framework backend, a React frontend, and an Nginx gateway, all orchestrated via Docker and deployed automatically using a GitHub Actions CI/CD pipeline</td>
       <td>
@@ -57,16 +69,6 @@ End-to-end web applications combining Django backends, frontend interfaces, and 
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=react"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/react.svg" alt="REACT" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=ruff"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/ruff.svg" alt="RUFF" height="22" vspace="2" hspace="2"></a>
-      </td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/briliov/practicum-django-blogicum">practicum-django-blogicum</a></td>
-      <td>This repository combines projects developed as part of the Yandex Practicum curriculum. Blogicum is a web platform where users can share their thoughts, create personal pages, and organize publications into thematic categories.</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/bootstrap.svg" alt="BOOTSTRAP" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlite.svg" alt="SQLITE" height="22" vspace="2" hspace="2"></a>
       </td>
     </tr>
   </tbody>
