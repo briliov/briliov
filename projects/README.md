@@ -18,7 +18,7 @@ Overview of personal pet projects, open-source tools, and backend practice repos
   </thead>
   <tbody>
     <tr>
-      <td><a href="showcase/README.md">Personal Projects</a> <sub>[7 projects]</sub></td>
+      <td><a href="showcase/README.md">Personal Projects</a> <sub>[5 projects]</sub></td>
       <td>Independent tools, automation bots, and developer utilities</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
