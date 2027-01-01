@@ -171,17 +171,6 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/briliov/algo-and-notes">algo-and-notes</a></td>
-      <td>Конспекты по Python, ООП, SOLID, архитектуре ПО и разборы алгоритмических задач.</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=jupyter-notebook"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jupyter-notebook.svg" alt="JUPYTER-NOTEBOOK" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      </td>
-      <td align="center">—</td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
       <td>Automated GitHub profile &amp; repository README builder: generates custom SVG tech badges, ASCII/SVG banners, and hierarchical project showcases via YAML configs and HTML anchors.</td>
       <td>
@@ -216,14 +205,6 @@
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" height="22" vspace="2" hspace="2"></a>
-      </td>
-      <td align="center">—</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/briliov/yandex-lms-python-basic">yandex-lms-python-basic</a></td>
-      <td>Collection of Python fundamentals, data structures, and algorithmic problem solutions from Yandex LMS.</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
       </td>
       <td align="center">—</td>
     </tr>
