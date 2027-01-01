@@ -171,27 +171,24 @@
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/briliov/algo-and-notes">algo-and-notes</a></td>
+      <td>Конспекты по Python, ООП, SOLID, архитектуре ПО и разборы алгоритмических задач.</td>
+      <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=jupyter-notebook"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jupyter-notebook.svg" alt="JUPYTER-NOTEBOOK" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
+      </td>
+      <td align="center">—</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/briliov/gh-readme-hub">gh-readme-hub</a></td>
       <td>Automated GitHub profile &amp; repository README builder: generates custom SVG tech badges, ASCII/SVG banners, and hierarchical project showcases via YAML configs and HTML anchors.</td>
       <td>
       <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB-ACTIONS" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=svg"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/svg.svg" alt="SVG" height="22" vspace="2" hspace="2"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=yaml"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/yaml.svg" alt="YAML" height="22" vspace="2" hspace="2"></a>
-      </td>
-      <td align="center">—</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/briliov/algo-and-notes">algo-and-notes</a></td>
-      <td>Конспекты по Python, ООП, SOLID, архитектуре ПО и разборы алгоритмических задач.</td>
-      <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=flake8"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/flake8.svg" alt="FLAKE8" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=jupyter-notebook"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jupyter-notebook.svg" alt="JUPYTER-NOTEBOOK" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=leetcode"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/leetcode.svg" alt="LEETCODE" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" height="22" vspace="2" hspace="2"></a>
-      <a href="https://github.com/briliov?tab=repositories&topic=solid"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/solid.svg" alt="SOLID" height="22" vspace="2" hspace="2"></a>
       </td>
       <td align="center">—</td>
     </tr>
